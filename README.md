@@ -2,5 +2,5 @@
 
 2026.12.18.(금)~12.19.(토) 제주융합과학연구원 AI·SW교육 우수기관 벤치마킹 워크샵(5명, 렌터카 이동) 서울 1박 2일 참여자용 안내 페이지입니다.
 
-- 웹페이지: https://code-ssu.github.io/jeju-ai-workshop-2026/
+- 웹페이지: https://codebee-kr.github.io/jeju-ai-workshop-2026/
 - 일정이 바뀌면 `index.html` 끝부분 스크립트의 `D1`, `D2`, `MEALS` 배열을 고칩니다.
